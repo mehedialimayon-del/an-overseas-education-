@@ -41,6 +41,8 @@ jobs:
           if [ -d overrides ]; then
             cp -a overrides/. site/
           fi
+      - name: Refresh verified Hungary 2027/28 central deadline
+        run: python3 scripts/refresh_hungary_2027.py
       - name: Publish independently sourced admissions examples
         run: |
           mkdir -p site/data
